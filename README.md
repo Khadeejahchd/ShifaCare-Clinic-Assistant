@@ -7,7 +7,7 @@ A full-stack AI-assisted clinic appointment booking and management portal built 
 ---
 
 ## Features 
-https://github.com/Khadeejahchd/ShifaCare-Clinic-Assistant
+
 
 - **AI Scheduling Assistant (English & Roman Urdu)** — Uses Groq LLM intent extraction (`openai/gpt-oss-120b` with fallback to `openai/gpt-oss-20b`) to understand requests like *"kal Dr. Nadia ke saath slot hai?"* or *"book me Friday at 4"*, while deterministic backend logic validates slots, enforces clinic rules, and requires explicit confirmation before modifying appointments.
 - **Zero Double-Booking** — Enforced at the database level with a partial unique index on `(doctor_id, date, time) WHERE status = 'BOOKED'`.
